@@ -105,10 +105,10 @@ Address:
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
-- **R1 — Discrimination Risk: Suspend fully automated shortlisting until fairness testing is completed to reduce legal exposure** 
-- **R2 —Bias Mitigation: Retrain or rebuild the model using more representative and diverse hiring data to minimise historical bias**
-- **R3 — Human Oversight: Require recruiters to review AI recommendations rather than relying on them automatically** 
-- **R4 —Transparency: Inform applicants that AI is used in screening and provide an appeals/review process** 
+- **R1** — Discrimination Risk: Suspend fully automated shortlisting until fairness testing is completed to reduce legal exposure. 
+- **R2** —Bias Mitigation: Retrain or rebuild the model using more representative and diverse hiring data to minimise historical bias.
+- **R3** — Human Oversight: Require recruiters to review AI recommendations rather than relying on them automatically. 
+- **R4** —Transparency: Inform applicants that AI is used in screening and provide an appeals/review process.
 
 
 ## 7) Implementation Notes (optional, ≤120 words)
