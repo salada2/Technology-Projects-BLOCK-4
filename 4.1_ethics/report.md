@@ -10,46 +10,62 @@
   - Scribe & Synthesiser: `Name` → `Abdulqadir`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-1`
+- **Case title:** `CASE-2`
 - **One-sentence summary:**
-- Tasked to help BrightHire decide how they should move going forward regarding hiring to protect them from legal issues.
+CargoMove Logistics introduced a smartphone-based tracking system to improve driver safety, but concerns have emerged about excessive monitoring, privacy, transparency, and compliance with data protection principles.
 - **Key context & facts (bullet points):**
-  - A rejected applicant has filed a complaint
-  - The company uses an AI system that is biased against some demographics
-  - Age discrimination is illegal in the UK
+ CargoMove tracks drivers' speed, routes, stops, and breaks through a smartphone app.
+- The system was introduced following several minor safety incidents.
+- Management claims monitoring has reduced accident rates and insurance risks.
+- Employee consent was embedded within a lengthy employment update.
+- Many drivers report not fully understanding the extent of monitoring.
+- Managers began using data to assess efficiency and driver behaviour.
+- A union complaint alleges excessive and intrusive data collection.
+- Questions have been raised regarding proportionality, transparency, and GDPR compliance.
+
   - 
 
 ## 2) Stakeholders
 List primary and secondary stakeholders and their interests.
 - **Primary:**
-- Applicants (aged 45+ & graduated from a lower ranked university)
-- HR staff
-- Senior leadership at BrightHire
-- Sponsors
-- **Secondary:**
-- Applicants in the future
-- Current employees
-- Shareholders
-- Clients
+- Delivery drivers
+- CargoMove management
+- HR and operations managers
+- Trade union representatives
+
+- **Secondary:** 
+- Customers awaiting deliveries
+- Data protection regulators (e.g., ICO)
+- Insurance providers
+- Wider workforce and future employees
+- Society interested in workplace privacy rights
+
 - 
 ## 3) Issues Identified
-- **Legal** (e.g., data protection, discrimination, safety, IP):
-- Equality act 2010 prevents age discrimination.
-- Risking discrimination cases created by AI systems.
-- Employer liability even when using an AI system.
+- **Legal** 
+- Compliance with UK GDPR data protection principles.
+- Possible breach of data minimisation requirements.
+- Transparency and informed consent concerns.
+- Lawful basis for employee monitoring.
+- Potential misuse of collected personal data.
+- Employer obligations regarding proportional and necessary surveillance.
   - 
 - **Ethical** (e.g., fairness, autonomy, accountability, transparency):    
-- Accountability for discriminatory outcomes.
-- Transparency and explainability of AI decisions.
-- Respect for equal opportunity and merit-based selection.
-- Human oversight versus automated decision-making
+- Employee autonomy and dignity.
+- Excessive workplace surveillance.
+- Fairness in performance evaluation.
+- Transparency regarding data collection and use.
+- Balancing safety benefits against privacy rights.
+- Trust between employees and management.
+
 
 - **Social** (e.g., societal impact, accessibility, digital divide, public trust):
-- Reduced employment opportunities for older workers.
-- Reinforcement of existing social inequalities.
-- Loss of public trust in AI recruitment systems.
-- Reduced workforce diversity and innovation.
-- Potential exclusion of non-traditional career pathways.
+- Increased anxiety and stress among workers.
+- Reduced morale and workplace satisfaction.
+- Erosion of trust in employers using monitoring technologies.
+- Normalisation of extensive workplace surveillance.
+- Potential impact on employee retention and recruitment.
+
 
 - 
   - 
@@ -57,76 +73,83 @@ List primary and secondary stakeholders and their interests.
 ## 4) Evidence from Sources
 > Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
 - **Laws/Regulation:**  
-- Equality Act 2010 (UK): Protects individuals from discrimination, including age discrimination, and applies to employment practices.
-- UK GDPR: Automated decision-making and personal data processing in recruitment require transparency and safeguards.
+- UK GDPR principles of lawfulness, fairness, transparency, purpose limitation, and data minimisation.
+- Data Protection Act 2018.
+- Information Commissioner's Office (ICO) guidance on employee monitoring and workplace privacy.
+
 - 
 - **Professional codes (ACM/IEEE):**  
-- ACM Code of Ethics: Avoid harm, ensure fairness, and prevent discrimination.
-- IEEE Code of Ethics: Prioritise public welfare, fairness, and ethical technology use.
+- ACM Code of Ethics: respect privacy, minimise harm, and maintain transparency.
+- IEEE Code of Ethics: prioritise public welfare while respecting individual rights.
+
  
  - **Similar cases / precedents:**  
- - Amazon reportedly abandoned an AI recruitment tool after it learned patterns that disadvantaged certain groups from historical hiring data.
-- Multiple public-sector and private-sector AI hiring systems have faced scrutiny over algorithmic bias.
+ -  Workplace monitoring cases reviewed by European and UK data protection authorities.
+- Regulatory scrutiny of GPS tracking and employee surveillance systems where monitoring exceeded legitimate business needs.
 - 
 - **Academic or news articles:**  
-- Research consistently shows machine-learning systems can reproduce historical biases contained within training data.
-- Studies on algorithmic fairness emphasise auditing, transparency, and human oversight in recruitment
+- Research showing excessive employee monitoring can reduce trust and increase workplace stress.
+- Studies highlighting the importance of proportionality and transparency in digital workplace surveillance.
+
 
 
 ## 5) Analysis & Trade-offs
 Address:
 - Where does existing law provide clarity or constraints?
 
-- The Equality Act 2010 prohibits discriminatory employment practices, including indirect discrimination where seemingly neutral processes disadvantage protected groups. Employers remain responsible for outcomes even when AI tools are supplied by third parties.
+-UK GDPR allows employers to process employee data when there is a legitimate business purpose, such as safety. However, monitoring must be necessary, proportionate, transparent, and limited to what is required for the stated purpose. Data minimisation requires organisations to avoid collecting excessive information.
 
 - What ethical tensions remain after legal compliance?
-
-- Even if minimum legal standards are met, ethical concerns remain regarding fairness, transparency, explainability, and whether historical bias should influence future hiring decisions.
+Even if legally compliant, continuous monitoring may make employees feel distrusted and constantly watched. Ethical concerns remain regarding autonomy, dignity, workplace culture, and whether safety objectives justify extensive data collection.
 
 
 - Short- and long-term social consequences?
+Short-term benefits include improved safety awareness, fewer accidents, and operational efficiency. Long-term consequences may include reduced trust, surveillance culture, increased worker stress, and wider acceptance of intrusive employee monitoring technologies.
 
-- Short-term efficiency gains may reduce recruitment costs and workload. Long-term use of biased systems could reinforce age-based exclusion, reduce workforce diversity, and undermine trust in AI-enabled employment decisions.
 
 
 **Your analysis (8–12 bullet points):**
-- - The system provides substantial operational efficiency benefits.
-- Historical hiring bias appears to have been encoded into the AI model.
-- Lower scores for older applicants suggest potential indirect age discrimination.
-- University preferences may disadvantage equally qualified candidates from other institutions.
-- Career changers may be unfairly excluded despite relevant skills.  
-- Human recruiters may over-trust algorithmic outputs.
-- Maintaining the system unchanged presents significant legal and reputational risk.
-- Eliminating AI completely would sacrifice efficiency benefits.
-- Retraining the model offers a balance between fairness and operational effectiveness.
-- Continuous auditing is necessary because bias can re-emerge over time.
+- The system provides legitimate safety benefits.
+- Accident reduction supports management's business justification.
+- Continuous collection of detailed location data may exceed what is necessary for safety.
+- Drivers were not clearly informed about the extent of monitoring.
+- Bundled consent weakens transparency and informed understanding.
+- Data originally collected for safety appears to be used for performance management.
+- Purpose expansion creates concerns about function creep.
+- Extensive surveillance can negatively affect employee wellbeing.
+- Employee trust may decline if monitoring feels punitive.
+- Complete removal of monitoring may reduce safety improvements.
+- Proportionate and targeted monitoring could preserve benefits while reducing privacy risks.
+- Strong governance and transparency measures are required to maintain legitimacy.
+
 
 
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
-- **R1** — Discrimination Risk: Suspend fully automated shortlisting until fairness testing is completed to reduce legal exposure. 
-- **R2** —Bias Mitigation: Retrain or rebuild the model using more representative and diverse hiring data to minimise historical bias.
-- **R3** — Human Oversight: Require recruiters to review AI recommendations rather than relying on them automatically. 
-- **R4** —Transparency: Inform applicants that AI is used in screening and provide an appeals/review process.
+- **R1** — Transparency: Provide clear, standalone privacy notices explaining exactly what data is collected, why it is collected, and how long it is retained.
+- **R2** - Data Minimisation: Limit tracking to safety-related metrics and stop collecting information that is not necessary for safety objectives.
+- **R3** —  Purpose Limitation: Separate safety monitoring from performance management unless employees are explicitly informed and the practice is justified. 
+- **R4** —Worker Engagement: Consult drivers and union representatives when designing monitoring policies to improve trust and accountability.
 
 
 ## 7) Implementation Notes (optional, ≤120 words)
 - Risks, mitigations, and any monitoring/assurance you propose.
-- 
-BrightHire should conduct a Data Protection Impact Assessment and fairness audit before redeploying the system. Risks include continued discriminatory outcomes, legal claims, reputational damage, and reduced applicant trust. Mitigation should include bias testing across age groups, regular monitoring, human review of all shortlisted candidates, and annual model validation. Independent auditing and clear governance responsibilities should be introduced. Success metrics should measure both recruitment efficiency and fairness outcomes across demographic groups.
+- CargoMove should introduce a revised monitoring policy supported by a Data Protection Impact Assessment. Risks include regulatory penalties, employee grievances, reputational damage, and lower staff morale. To mitigate these risks, the company should limit data collection, establish retention schedules, provide clear communication, and create mechanisms allowing employees to challenge decisions based on monitoring data. Monitoring outcomes should be reviewed quarterly to ensure that privacy impacts remain proportionate to safety benefits. Independent audits and union consultation should form part of ongoing assurance processes.
+
 
 ## 8) Team Reflection (≤120 words)
 - What worked in collaboration and where you’d improve?
-- 
-The team worked effectively by dividing research into legal, ethical, and social dimensions and then combining findings into a unified analysis. Regular discussion helped identify trade-offs between efficiency and fairness, leading to balanced recommendations. Collaboration was strongest during stakeholder analysis and recommendation development. To improve future projects, the team would allocate more time to reviewing academic evidence and verifying sources earlier in the process. A structured review process before submission would also improve consistency and reduce duplication of effort.
+- The group successfully examined the case from legal, ethical, and social perspectives. Dividing responsibilities allowed members to investigate GDPR requirements, workplace ethics, and organisational impacts in depth. Regular discussion helped balance competing interests between safety objectives and employee privacy rights. The team effectively identified key trade-offs and developed practical recommendations. In future work, the group would improve by conducting more detailed reviews of regulatory guidance and incorporating additional real-world workplace surveillance cases to strengthen the analysis.
+
 ---
 
 ### References
-1. Equality Act 2010 Guidance (UK Government).
-2. AI-Assisted Recruitment: Six Safeguards to Reduce Discrimination Risk, RIAA Barker Gillette.
-3. AI in Hiring and Employment Decisions: What UK Employers Must Do to Stay Compliant, AIRiskAware.
+1. UK GDPR.
+2. Data Protection Act 2018.
+3. Information Commissioner's Office (ICO) Employment Practices and Monitoring Guidance.
 4. ACM Code of Ethics and Professional Conduct.
 5. IEEE Code of Ethics.
-6. Barocas, S., Hardt, M., & Narayanan, A. Fairness and Machine Learning.
+6. European Data Protection Board guidance on employee monitoring.
+7. Academic literature on workplace surveillance, privacy, and employee wellbeing.
 
