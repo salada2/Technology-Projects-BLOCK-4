@@ -10,7 +10,7 @@
   - Scribe & Synthesiser: `Name` → `Abdulqadir`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
+- **Case title:** `CASE-1`
 - **One-sentence summary:**
 - Tasked to help BrightHire decide how they should move going forward regarding hiring to protect them from legal issues.
 - **Key context & facts (bullet points):**
