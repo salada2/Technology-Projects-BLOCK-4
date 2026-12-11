@@ -63,7 +63,6 @@ Microsoft should publish region-level location-based carbon-intensity and water-
   Netflix should automatically schedule non-urgent processing tasks, such as analytics and video encoding, during periods of lower grid carbon intensity. This would reduce emissions without affecting user experience. Netflix should also provide more detailed reporting on infrastructure-related carbon and water impacts so stakeholders can better understand the environmental effects of large-scale streaming operations.
 
 ---
-
 ## References (numbered list with links)
 [1] Microsoft Environmental Sustainability Report 2024
 https://blogs.microsoft.com/on-the-issues/2024/05/15/microsoft-environmental-sustainability-report-2024/
